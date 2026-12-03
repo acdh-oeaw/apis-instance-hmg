@@ -1,0 +1,6 @@
+{% extends "entities/entity_form.html" %}
+{% load bibsonomy_templatetags %}
+{% load core %}
+{% block object-actions %}
+{% link_to_reference_on obj=object modal=True %}
+{% endblock object-actions %}

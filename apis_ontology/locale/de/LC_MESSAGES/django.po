@@ -8,293 +8,404 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-31 10:31+0000\n"
+"POT-Creation-Date: 2026-12-03 18:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Saranya Balasubramanian <saranya.balasubramanian@oeaw.ac."
-"at>\n"
+"Last-Translator: Saranya Balasubramanian <saranya.balasubramanian@oeaw.ac.at>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: apis_ontology/models.py:20
+#: models.py:21 models.py:22
+msgid "Glossary"
+msgstr "Glossar"
+
+#: models.py:27 models.py:285
+msgid "Glossary terms"
+msgstr "Glossarbegriffe"
+
+#: models.py:38
 msgid "Start"
 msgstr "Beginn"
 
-#: apis_ontology/models.py:25
+#: models.py:43
 msgid "End"
 msgstr "Ende"
 
-#: apis_ontology/models.py:46
+#: models.py:64
 msgid "Event category"
 msgstr "Kategorisierung (Ereignisse)"
 
-#: apis_ontology/models.py:47
+#: models.py:65
 msgid "Event categories"
 msgstr "Kategorisierungen (Ereignisse)"
 
-#: apis_ontology/models.py:53
+#: models.py:70 models.py:138 models.py:258
+#| msgid "Label Type"
+msgid "Label"
+msgstr "Bezeichnung"
+
+#: models.py:73
 msgid "Category"
 msgstr "Kategorisierung"
 
-#: apis_ontology/models.py:57
+#: models.py:75 models.py:139
+#| msgid "Position"
+msgid "Description"
+msgstr "Beschreibung"
+
+#: models.py:77
 msgid "background"
 msgstr "Hintergrund"
 
-#: apis_ontology/models.py:60 apis_ontology/models.py:182
+#: models.py:80
 msgid "anecdotes"
 msgstr "Anekdoten"
 
-#: apis_ontology/models.py:63
+#: models.py:83
 msgid "Turning point"
 msgstr "Wendepunkte"
 
-#: apis_ontology/models.py:65
+#: models.py:85
 msgid "Decisive moment"
 msgstr "Entscheidende Momente"
 
-#: apis_ontology/models.py:67
+#: models.py:87
 msgid "short term effects"
 msgstr "Kurzfristige Auswirkungen"
 
-#: apis_ontology/models.py:70
+#: models.py:90
 msgid "long term effects"
 msgstr "Langfristige Auswirkungen"
 
-#: apis_ontology/models.py:73
+#: models.py:93
 msgid "changes"
 msgstr "Veränderungen"
 
-#: apis_ontology/models.py:75
+#: models.py:95
 msgid "historical significance"
 msgstr "Historische Bedeutung"
 
-#: apis_ontology/models.py:78
+#: models.py:98
 msgid "interpretation"
 msgstr "Nachwelt"
 
-#: apis_ontology/models.py:81
+#: models.py:101
 msgid "commemoration"
 msgstr "Gedenken"
 
-#: apis_ontology/models.py:85
+#: models.py:105
 msgid "Event"
 msgstr "Ereignis"
 
-#: apis_ontology/models.py:86
+#: models.py:106
 msgid "Events"
 msgstr "Ereignisse"
 
-#: apis_ontology/models.py:99
+#: models.py:142
+msgid "Insigne"
+msgstr "Insigne"
+
+#: models.py:143
+msgid "Insigia"
+msgstr "Insignien"
+
+#: models.py:158
 msgid "Place Category"
 msgstr "Kategorisierung (Orte)"
 
-#: apis_ontology/models.py:100
+#: models.py:159
 msgid "Place Categories"
 msgstr "Kategorisierungen (Orte)"
 
-#: apis_ontology/models.py:108
+#: models.py:167
 msgid "Event Site"
 msgstr "Ereignisort"
 
-#: apis_ontology/models.py:109
+#: models.py:168
 msgid "Memorial Site"
 msgstr "Gedenkstätte"
 
-#: apis_ontology/models.py:110
+#: models.py:169
 msgid "Other names"
 msgstr "Andere Bezeichnungen"
 
-#: apis_ontology/models.py:114
+#: models.py:173
 msgid "Kind of Place"
 msgstr "Art von Ort"
 
-#: apis_ontology/models.py:116
+#: models.py:175
 msgid "Address"
 msgstr "Adresse"
 
-#: apis_ontology/models.py:117
+#: models.py:176
 msgid "History"
 msgstr "Geschichte"
 
-#: apis_ontology/models.py:119
+#: models.py:178
 msgid "Current role"
 msgstr "Derzeitige Funktion"
 
-#: apis_ontology/models.py:121
+#: models.py:180
 msgid "Past roles"
 msgstr "Frühere Funktionen"
 
-#: apis_ontology/models.py:123
+#: models.py:182
 msgid "Origin of name"
 msgstr "Herkunft des Namens"
 
-#: apis_ontology/models.py:127
+#: models.py:186
 msgid "Place"
 msgstr "Ort"
 
-#: apis_ontology/models.py:128
+#: models.py:187
 msgid "Places"
 msgstr "Orte"
 
-#: apis_ontology/models.py:133
+#: models.py:192
 msgid "Label Type"
 msgstr "Art"
 
-#: apis_ontology/models.py:136
+#: models.py:195
 msgid "Abbreviation"
 msgstr "Abkürzung"
 
-#: apis_ontology/models.py:144 apis_ontology/models.py:145
-#: apis_ontology/models.py:173
-msgid "Honours"
-msgstr "Ehrungen"
+#: models.py:201
+msgid "Nobility"
+msgstr "Adel"
 
-#: apis_ontology/models.py:150
+#: models.py:202
+msgid "nobilities"
+msgstr "Adelsstände"
+
+#: models.py:207
 msgid "Person"
 msgstr "Person"
 
-#: apis_ontology/models.py:151
+#: models.py:208
 msgid "Persons"
 msgstr "Personen"
 
-#: apis_ontology/models.py:154
+#: models.py:211
 msgid "male"
 msgstr "Männlich"
 
-#: apis_ontology/models.py:155
+#: models.py:212
 msgid "female"
 msgstr "Weiblich"
 
-#: apis_ontology/models.py:163
+#: models.py:220
 msgid "Gender"
 msgstr "Geschlecht"
 
-#: apis_ontology/models.py:167
+#: models.py:224
 msgid "Title"
 msgstr "Titel"
 
-#: apis_ontology/models.py:170
-msgid "Qualification"
-msgstr "Ausbildung"
+#: models.py:226
+msgid "bionote"
+msgstr "Kurzbiografie"
 
-#: apis_ontology/models.py:172
-msgid "Career"
-msgstr "Berufliche Laufbahn"
+#: models.py:228
+msgid "Attended military basic education"
+msgstr "Militärische Grundausbildung absolviert"
 
-#: apis_ontology/models.py:175
-msgid "Controversies"
-msgstr "Vorkommnisse"
+#: models.py:235
+#| msgid "Honours"
+msgid "Donor"
+msgstr "Spendende"
 
-#: apis_ontology/models.py:178
-msgid "achievements"
-msgstr "Besondere Leistungen"
+#: models.py:236
+msgid "Purpose"
+msgstr "Zweck"
 
-#: apis_ontology/models.py:192
+#: models.py:239 models.py:240
+msgid "Honours"
+msgstr "Ehrungen"
+
+#: models.py:249
 msgid "Bureau"
 msgstr "Dienststelle"
 
-#: apis_ontology/models.py:193
+#: models.py:250
 msgid "Bureaus"
 msgstr "Dienststellen"
 
-#: apis_ontology/models.py:197
+#: models.py:262
+msgid "Date"
+msgstr "Datum"
+
+#: models.py:263
+msgid "Original date of the event that is celebrated every year"
+msgstr "Ursprüngliches Datum des jährlich gefeierten Ereignisses"
+
+#: models.py:268
+msgid "Additional texts"
+msgstr "Zusätzliche Texte"
+
+#: models.py:272
+msgid "Traditionstag"
+msgstr "Traditionstag"
+
+#: models.py:273
+msgid "Traditionstage"
+msgstr "Traditionstage"
+
+#: models.py:283
 msgid "Notes"
 msgstr "Anmerkungen"
 
-#: apis_ontology/models.py:214
+#: models.py:305
+msgid "In relation to event"
+msgstr "In Bezug auf Ereignis"
+
+#: models.py:310
+#| msgid "Honours"
+msgid "has honours"
+msgstr "Ehrungen"
+
+#: models.py:314
+msgid "is an honour of"
+msgstr "ist eine Auszeichnung von"
+
+#: models.py:327
 msgid "occurred at"
 msgstr "stattfand in"
 
-#: apis_ontology/models.py:218
+#: models.py:331
 msgid "place of occurence of"
 msgstr "Ort des Ereignisses"
 
-#: apis_ontology/models.py:231
+#: models.py:344
 msgid "born in"
 msgstr "geboren in"
 
-#: apis_ontology/models.py:235
+#: models.py:348
 msgid "place of birth of"
 msgstr "Geburtsort von"
 
-#: apis_ontology/models.py:248
+#: models.py:361
 msgid "parent of"
 msgstr "Elternteil von"
 
-#: apis_ontology/models.py:252
+#: models.py:365
 msgid "child of"
 msgstr "Kind von"
 
-#: apis_ontology/models.py:265 apis_ontology/models.py:269
+#: models.py:378 models.py:382
 msgid "sibling of"
 msgstr "Geschwister von"
 
-#: apis_ontology/models.py:282 apis_ontology/models.py:286
+#: models.py:395 models.py:399
 msgid "partner of"
 msgstr "Partner/in von"
 
-#: apis_ontology/models.py:300 apis_ontology/models.py:304
+#: models.py:413 models.py:417
 msgid "related to"
 msgstr "Verwandter von"
 
-#: apis_ontology/models.py:315
+#: models.py:428
 msgid "died in"
 msgstr "verstorben in"
 
-#: apis_ontology/models.py:319
+#: models.py:432
 msgid "place of death of"
 msgstr "Todesort von"
 
-#: apis_ontology/models.py:332 apis_ontology/models.py:366
+#: models.py:445 models.py:479
 msgid "active at"
 msgstr "tätig in"
 
-#: apis_ontology/models.py:336 apis_ontology/models.py:370
+#: models.py:449 models.py:483
 msgid "place of activity of"
 msgstr "Tätigkeitsort von"
 
-#: apis_ontology/models.py:349
+#: models.py:462
 msgid "participated in"
 msgstr "teilgenommen an"
 
-#: apis_ontology/models.py:353
+#: models.py:466
 msgid "included as participant"
 msgstr "eingeschlossen als Teilnehmer"
 
-#: apis_ontology/models.py:381
+#: models.py:494
 msgid "worked for"
 msgstr "arbeitete für"
 
-#: apis_ontology/models.py:385
+#: models.py:498
 msgid "employed by"
 msgstr "angestellt bei"
 
-#: apis_ontology/models.py:400
+#: models.py:513
 msgid "Position"
 msgstr "Position"
 
-#: apis_ontology/models.py:404
+#: models.py:517
 msgid "is an important moment in"
 msgstr "ist ein wichtiger Moment in"
 
-#: apis_ontology/models.py:408
+#: models.py:521
 msgid "contains the moment"
 msgstr "enthält den Moment"
 
-#: apis_ontology/models.py:421
+#: models.py:534
 msgid "is relevant to"
 msgstr "ist relevant für"
 
-#: apis_ontology/models.py:425
+#: models.py:538
 msgid "is relevant for"
 msgstr "ist relevant für"
 
-#: apis_ontology/templates/base.html:16
-msgid "About"
-msgstr "Über"
+#: models.py:551
+#| msgid "related to"
+msgid "located at"
+msgstr "Befindet sich in"
 
-#: apis_ontology/templates/base.html:19
-msgid "Data model"
-msgstr "Datenmodell"
+#: models.py:555
+msgid "location of"
+msgstr "Standort von"
+
+#: models.py:568
+msgid "belongs to"
+msgstr "gehört zu"
+
+#: models.py:572
+msgid "owns"
+msgstr "besitzt"
+
+#: models.py:585
+msgid "maintained by"
+msgstr "gepflegt von"
+
+#: models.py:589
+msgid "maintains"
+msgstr "pflegt"
+
+#: models.py:602 models.py:619
+#| msgid "commemoration"
+msgid "commemorates"
+msgstr "erinnert an"
+
+#: models.py:606 models.py:623
+#| msgid "commemoration"
+msgid "is commemorated by"
+msgstr "wird erinnert durch"
+
+#~ msgid "Qualification"
+#~ msgstr "Ausbildung"
+
+#~ msgid "Career"
+#~ msgstr "Berufliche Laufbahn"
+
+#~ msgid "Controversies"
+#~ msgstr "Kontroversen"
+
+#~ msgid "achievements"
+#~ msgstr "Besondere Leistungen"
+
+#~ msgid "About"
+#~ msgstr "Über"
+
+#~ msgid "Data model"
+#~ msgstr "Datenmodell"

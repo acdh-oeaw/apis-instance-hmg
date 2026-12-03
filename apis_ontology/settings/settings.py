@@ -22,6 +22,7 @@ EXTRA_APPS = [
     "django.contrib.postgres",
     "django_interval",
     "apis_core.documentation",
+    "apis_bibsonomy",
 ]
 
 for app in EXTRA_APPS:
@@ -41,3 +42,13 @@ LANGUAGES = [
 ]
 
 LOCALE_PATHS = [BASE_DIR / "locale"]
+
+APIS_BIBSONOMY = [
+    {
+        "type": "zotero",
+        "url": "https://api.zotero.org",
+        "user": os.environ.get("APIS_BIBSONOMY_USER"),
+        "API key": os.environ.get("APIS_BIBSONOMY_PASSWORD"),
+        "group": "6759623",
+    }
+]

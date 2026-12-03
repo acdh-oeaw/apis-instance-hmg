@@ -1,0 +1,37 @@
+{% load generic %}
+{% load uris %}
+{% load references %}
+{% autoescape off %}
+{% block details %}
+<table class="table table-hover">
+    {% modeldict object as d %}
+    {% for key, value in d.items %}
+    {% model_field_template_lookup_list object key "table_row" as template_list %}
+    {% include template_list %}
+    {% endfor %}
+    {% block uris %}
+    {% if uris or object.Config.enable_uris %}
+    <tr>
+        <th>Uris</th>
+        <td>{% list_uris_on_object object editable=True %}</td>
+    </tr>
+    {% endif %}
+    {% endblock uris %}
+</table>
+{% endblock details %}
+{% endautoescape %}
+
+{% block references %}
+{% with refs=object|get_references %}
+{% if refs %}
+<div id="referenceon{{ object.content_type.id }}_{{ object.pk }}dlg">
+    References:
+    <ul>
+        {% for ref in refs %}
+        <li>{{ ref }}</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endif %}
+{% endwith %}
+{% endblock references %}

@@ -232,7 +232,7 @@ class Person(EntityMixin, E21_Person, AbstractEntity, VersionMixin):
 class HonoursEntity(Entity, SimpleLabelModel, DateMixin, AbstractEntity, VersionMixin):
     """Model representing an award or recognition."""
 
-    donour = models.ManyToManyField(Person, verbose_name=_("Donour"))
+    donour = models.ManyToManyField(Person, verbose_name=_("Donor"))
     purpose = models.TextField(blank=True, null=True, verbose_name=_("Purpose"))
 
     class Meta(SimpleLabelModel.Meta):
@@ -248,6 +248,35 @@ class Bureau(EntityMixin, E74_Group, AbstractEntity, VersionMixin):
     class Meta(E74_Group.Meta):
         verbose_name = _("Bureau")
         verbose_name_plural = _("Bureaus")
+
+
+class Traditionstag(EntityMixin, AbstractEntity, VersionMixin):
+    """
+    A day to commemorate an event/person
+    """
+
+    label = models.CharField(max_length=255, blank=True, verbose_name=_("Label"))
+    date = FuzzyDateParserField(
+        null=True,
+        blank=True,
+        verbose_name=_("Date"),
+        help_text=_("Original date of the event that is celebrated every year"),
+    )
+    additional_texts = models.JSONField(
+        default=list,
+        blank=True,
+        verbose_name=_("Additional texts"),
+    )
+
+    class Meta:
+        verbose_name = _("Traditionstag")
+        verbose_name_plural = _("Traditionstage")
+        ordering = ["date_date_sort"]
+
+    def __str__(self):
+        if self.label:
+            return f"{self.label} ({self.pk})"
+        return f"Traditionstag ({self.pk})"
 
 
 class RelationMixin(DateMixin, Relation, VersionMixin):
@@ -541,3 +570,54 @@ class InsignePossessedByBureau(RelationMixin):
     @classmethod
     def reverse_name(self):
         return _("owns")
+
+
+class TraditionstagMaintainedByBureau(RelationMixin):
+    """
+    Traditionstag (gepflegt von / pflegt) Bureau
+    """
+
+    subj_model = Traditionstag
+    obj_model = Bureau
+
+    @classmethod
+    def name(cls):
+        return _("maintained by")
+
+    @classmethod
+    def reverse_name(self):
+        return _("maintains")
+
+
+class TraditionstagCommemoratesPerson(RelationMixin):
+    """
+    Traditionstag (erinnert an / wird erinnert durch) Person
+    """
+
+    subj_model = Traditionstag
+    obj_model = Person
+
+    @classmethod
+    def name(cls):
+        return _("commemorates")
+
+    @classmethod
+    def reverse_name(self):
+        return _("is commemorated by")
+
+
+class TraditionstagCommemoratesEvent(RelationMixin):
+    """
+    Traditionstag (erinnert an / wird erinnert durch) Event
+    """
+
+    subj_model = Traditionstag
+    obj_model = Event
+
+    @classmethod
+    def name(cls):
+        return _("commemorates")
+
+    @classmethod
+    def reverse_name(self):
+        return _("is commemorated by")
